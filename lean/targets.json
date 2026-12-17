@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-020240-B733-BeaverMathOlympiadOneMachineHaltsFromBlankTape",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8eb644e57a0415516c4d72fec8b7817883281ca1f82696883d073c887396364e",
+      "source": {
+        "revision": "7f295143aaa5a84d8c2d7fa0593e1f444ecca15f",
+        "path": "README.md",
+        "sha256": "c16cf006597e1aa4c2b72f4f4a8db02a9b6f4d6c2eed3fbe44e98949b4d572e7",
+        "authors": [
+          "Jason Yuen"
+        ],
+        "locator": "Section 1.2, Problem 1.1 (BMO Problem 1), p. 7 of arXiv:2509.12337v2. The individual machine page quotes the original question from 25 June 2024.",
+        "prior_credit": "Jason Yuen, also known as -d, discovered the machine and asked about its halting. The bbchallenge Collaboration published the equivalent question about a sequence of pairs. Community work and Dos Santos et al. verified accelerated rules."
+      },
+      "reading": {
+        "en": {
+          "statement": "The machine in Beaver Math Olympiad Problem 1 is the six-state, two-symbol Turing machine below. The two columns give the instructions for the symbol read.\n\n$$\n\\begin{array}{c|cc}\n\\text{State} & 0 & 1 \\\\ \\hline\nA & \\mathtt{1RB} & \\mathtt{1RE} \\\\\nB & \\mathtt{1LC} & \\mathtt{0RA} \\\\\nC & \\mathtt{0RD} & \\mathtt{1LB} \\\\\nD & \\mathtt{---} & \\mathtt{1RC} \\\\\nE & \\mathtt{1LF} & \\mathtt{1RE} \\\\\nF & \\mathtt{0LB} & \\mathtt{0LE} \\\\\n\\end{array}\n$$\n\nProve that the machine halts or prove that it runs forever.\n\nThe bbchallenge Collaboration gives an equivalent question about a sequence of pairs of natural numbers. Start at $(1,2)$. From $(a,b)$ go to $(a-b,4b+2)$ if $a\\ge b$, or to $(2a+1,b-a)$ if $a<b$. The machine halts exactly when the sequence reaches a pair with equal coordinates.\n\nThis determines the behavior of one machine in the classification for $\\mathrm{BB}(6)$. Determining the exact sixth Busy Beaver value requires a halting run that attains the maximum and a matching upper bound for all halting machines in this class.",
+          "title": "Does the machine in Beaver Math Olympiad Problem 1 halt on a blank tape?",
+          "value": "Classifies the machine of Beaver Math Olympiad Problem One in the six-state Busy Beaver search. The frozen target gives the same halting decision directly on the specified Turing machine."
+        },
+        "zh": {
+          "statement": "海狸数学奥林匹克第 1 题所对应的是下表给出的六状态、二符号图灵机。两列分别给出读到对应符号时的指令。\n\n$$\n\\begin{array}{c|cc}\n\\text{状态} & 0 & 1 \\\\ \\hline\nA & \\mathtt{1RB} & \\mathtt{1RE} \\\\\nB & \\mathtt{1LC} & \\mathtt{0RA} \\\\\nC & \\mathtt{0RD} & \\mathtt{1LB} \\\\\nD & \\mathtt{---} & \\mathtt{1RC} \\\\\nE & \\mathtt{1LF} & \\mathtt{1RE} \\\\\nF & \\mathtt{0LB} & \\mathtt{0LE} \\\\\n\\end{array}\n$$\n\n请证明这台机器会停机，或证明它会一直运行。\n\nbbchallenge 协作组给出了一个关于自然数数对序列的等价问题。先取 $(1,2)$。若 $a\\ge b$，则从 $(a,b)$ 到 $(a-b,4b+2)$，若 $a<b$，则到 $(2a+1,b-a)$。机器停机当且仅当序列中出现两个坐标相等的数对。\n\n这道子题判定 $\\mathrm{BB}(6)$ 分类中的一台机器。精确求出第六个忙海狸数，还需要一条达到最大步数的停机运行，以及对这类所有停机机器成立的同一上界。",
+          "title": "从空白纸带启动后，海狸数学奥林匹克第 1 题的机器会停机吗？",
+          "value": "在六状态忙海狸搜索中判定海狸数学奥林匹克第 1 题的机器。固定目标直接刻画该图灵机的停机性。"
+        }
+      }
+    }
+  }
 }
